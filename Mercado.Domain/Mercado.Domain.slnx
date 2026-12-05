@@ -1,3 +1,6 @@
 <Solution>
+  <Project Path="Mercado.Application/Mercado.Application.csproj" Id="4516b9b0-8e0f-4ccf-8208-83826d8f8bc6" />
   <Project Path="Mercado.Domain/Mercado.Domain.csproj" />
+  <Project Path="Mercado.Infrastructure/Mercado.Infrastructure.csproj" Id="4e534aac-a40c-4058-98ac-1823f496bc9a" />
+  <Project Path="Mercado.UI/Mercado.UI.csproj" Id="04d30f92-184d-4ebc-aec5-d97dd1bb8a38" />
 </Solution>
