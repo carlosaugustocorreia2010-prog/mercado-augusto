@@ -1,0 +1,29 @@
+# Build outputs
+**/bin/
+**/obj/
+**/artifacts/
+**/publish/
+**/TestResults/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.ide
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
